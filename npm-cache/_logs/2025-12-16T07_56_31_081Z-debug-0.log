@@ -1,0 +1,1517 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\yashv\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.3.0
+2 info using node@v20.19.1
+3 silly config load:file:C:\Users\yashv\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\.npmrc
+5 silly config load:file:C:\Users\yashv\.npmrc
+6 silly config load:file:C:\Users\yashv\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install next@latest
+8 verbose argv "install" "next@latest"
+9 verbose logfile logs-max:10 dir:C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\npm-cache\_logs\2025-12-16T07_56_31_081Z-
+10 verbose logfile C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\npm-cache\_logs\2025-12-16T07_56_31_081Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+14 http fetch GET 200 https://registry.npmjs.org/next 1189ms (cache revalidated)
+15 silly packumentCache corgi:https://registry.npmjs.org/next set size:23023972 disposed:false
+16 silly idealTree buildDeps
+17 silly fetch manifest next@16.0.10
+18 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/next 1125ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/next set size:undefined disposed:false
+21 silly fetch manifest @opentelemetry/api@^1.1.0
+22 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+23 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 194ms (cache miss)
+24 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:undefined disposed:false
+25 silly fetch manifest @playwright/test@^1.51.1
+26 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest cache-miss
+27 http fetch GET 200 https://registry.npmjs.org/@playwright%2ftest 641ms (cache miss)
+28 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest set size:undefined disposed:false
+29 silly fetch manifest babel-plugin-react-compiler@*
+30 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler cache-miss
+31 http fetch GET 200 https://registry.npmjs.org/babel-plugin-react-compiler 213ms (cache miss)
+32 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler set size:undefined disposed:false
+33 silly fetch manifest react@^19.0.0
+34 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+35 http fetch GET 200 https://registry.npmjs.org/react 322ms (cache miss)
+36 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+37 silly fetch manifest react-dom@^19.0.0
+38 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+39 http fetch GET 200 https://registry.npmjs.org/react-dom 350ms (cache miss)
+40 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+41 silly fetch manifest sass@^1.3.0
+42 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+43 http fetch GET 200 https://registry.npmjs.org/sass 185ms (cache miss)
+44 silly packumentCache full:https://registry.npmjs.org/sass set size:undefined disposed:false
+45 silly placeDep ROOT next@16.0.10 REPLACE for: blunderbuster@0.1.0 want: 16.0.10
+46 silly fetch manifest @next/env@16.0.10
+47 silly packumentCache full:https://registry.npmjs.org/@next%2fenv cache-miss
+48 silly fetch manifest sharp@^0.34.4
+49 silly packumentCache full:https://registry.npmjs.org/sharp cache-miss
+50 silly fetch manifest @next/swc-darwin-x64@16.0.10
+51 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 cache-miss
+52 silly fetch manifest @next/swc-darwin-arm64@16.0.10
+53 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 cache-miss
+54 silly fetch manifest @next/swc-linux-x64-gnu@16.0.10
+55 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu cache-miss
+56 silly fetch manifest @next/swc-linux-x64-musl@16.0.10
+57 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl cache-miss
+58 silly fetch manifest @next/swc-win32-x64-msvc@16.0.10
+59 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/sharp 496ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/sharp set size:undefined disposed:false
+62 silly fetch manifest @next/swc-linux-arm64-gnu@16.0.10
+63 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/@next%2fenv 1068ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/@next%2fenv set size:undefined disposed:false
+66 silly fetch manifest @next/swc-linux-arm64-musl@16.0.10
+67 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-musl 1650ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl set size:undefined disposed:false
+70 silly fetch manifest @next/swc-win32-arm64-msvc@16.0.10
+71 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-arm64 1874ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 set size:undefined disposed:false
+74 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 1409ms (cache miss)
+75 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu set size:undefined disposed:false
+76 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 2002ms (cache miss)
+77 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu set size:undefined disposed:false
+78 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-x64 2091ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 set size:undefined disposed:false
+80 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-x64-msvc 2430ms (cache miss)
+81 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc set size:undefined disposed:false
+82 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 1980ms (cache miss)
+83 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl set size:undefined disposed:false
+84 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 2133ms (cache miss)
+85 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc set size:undefined disposed:false
+86 silly placeDep ROOT @next/env@16.0.10 OK for: next@16.0.10 want: 16.0.10
+87 silly placeDep ROOT @next/swc-darwin-arm64@16.0.10 OK for: next@16.0.10 want: 16.0.10
+88 silly placeDep ROOT @next/swc-darwin-x64@16.0.10 OK for: next@16.0.10 want: 16.0.10
+89 silly placeDep ROOT @next/swc-linux-arm64-gnu@16.0.10 OK for: next@16.0.10 want: 16.0.10
+90 silly placeDep ROOT @next/swc-linux-arm64-musl@16.0.10 OK for: next@16.0.10 want: 16.0.10
+91 silly placeDep ROOT @next/swc-linux-x64-gnu@16.0.10 OK for: next@16.0.10 want: 16.0.10
+92 silly placeDep ROOT @next/swc-linux-x64-musl@16.0.10 OK for: next@16.0.10 want: 16.0.10
+93 silly placeDep ROOT @next/swc-win32-arm64-msvc@16.0.10 OK for: next@16.0.10 want: 16.0.10
+94 silly placeDep ROOT @next/swc-win32-x64-msvc@16.0.10 OK for: next@16.0.10 want: 16.0.10
+95 silly placeDep ROOT sharp@0.34.5 OK for: next@16.0.10 want: ^0.34.4
+96 silly fetch manifest @img/colour@^1.0.0
+97 silly packumentCache full:https://registry.npmjs.org/@img%2fcolour cache-miss
+98 silly fetch manifest detect-libc@^2.1.2
+99 silly packumentCache full:https://registry.npmjs.org/detect-libc cache-miss
+100 silly fetch manifest semver@^7.7.3
+101 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+102 silly fetch manifest @img/sharp-darwin-arm64@0.34.5
+103 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 cache-miss
+104 silly fetch manifest @img/sharp-darwin-x64@0.34.5
+105 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 cache-miss
+106 silly fetch manifest @img/sharp-libvips-darwin-arm64@1.2.4
+107 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 cache-miss
+108 silly fetch manifest @img/sharp-libvips-darwin-x64@1.2.4
+109 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 cache-miss
+110 http fetch GET 200 https://registry.npmjs.org/detect-libc 107ms (cache miss)
+111 silly packumentCache full:https://registry.npmjs.org/detect-libc set size:undefined disposed:false
+112 silly fetch manifest @img/sharp-libvips-linux-arm@1.2.4
+113 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm cache-miss
+114 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-x64 151ms (cache miss)
+115 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 set size:undefined disposed:false
+116 silly fetch manifest @img/sharp-libvips-linux-arm64@1.2.4
+117 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 cache-miss
+118 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-arm64 159ms (cache miss)
+119 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 set size:undefined disposed:false
+120 silly fetch manifest @img/sharp-libvips-linux-ppc64@1.2.4
+121 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 cache-miss
+122 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 169ms (cache miss)
+123 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 set size:undefined disposed:false
+124 silly fetch manifest @img/sharp-libvips-linux-riscv64@1.2.4
+125 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 cache-miss
+126 http fetch GET 200 https://registry.npmjs.org/semver 175ms (cache miss)
+127 silly packumentCache full:https://registry.npmjs.org/semver set size:undefined disposed:false
+128 silly fetch manifest @img/sharp-libvips-linux-s390x@1.2.4
+129 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x cache-miss
+130 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 182ms (cache miss)
+131 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 set size:undefined disposed:false
+132 silly fetch manifest @img/sharp-libvips-linux-x64@1.2.4
+133 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 cache-miss
+134 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm 129ms (cache miss)
+135 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm set size:undefined disposed:false
+136 silly fetch manifest @img/sharp-libvips-linuxmusl-arm64@1.2.4
+137 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 cache-miss
+138 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 129ms (cache miss)
+139 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 set size:undefined disposed:false
+140 silly fetch manifest @img/sharp-libvips-linuxmusl-x64@1.2.4
+141 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 cache-miss
+142 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 147ms (cache miss)
+143 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 set size:undefined disposed:false
+144 silly fetch manifest @img/sharp-linux-arm@0.34.5
+145 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm cache-miss
+146 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 138ms (cache miss)
+147 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 set size:undefined disposed:false
+148 silly fetch manifest @img/sharp-linux-arm64@0.34.5
+149 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 cache-miss
+150 http fetch GET 200 https://registry.npmjs.org/@img%2fcolour 407ms (cache miss)
+151 silly packumentCache full:https://registry.npmjs.org/@img%2fcolour set size:undefined disposed:false
+152 silly fetch manifest @img/sharp-linux-ppc64@0.34.5
+153 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 cache-miss
+154 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 124ms (cache miss)
+155 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 set size:undefined disposed:false
+156 silly fetch manifest @img/sharp-linux-riscv64@0.34.5
+157 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 cache-miss
+158 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm 147ms (cache miss)
+159 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm set size:undefined disposed:false
+160 silly fetch manifest @img/sharp-linux-s390x@0.34.5
+161 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x cache-miss
+162 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm64 117ms (cache miss)
+163 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 set size:undefined disposed:false
+164 silly fetch manifest @img/sharp-linux-x64@0.34.5
+165 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 cache-miss
+166 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x 438ms (cache miss)
+167 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x set size:undefined disposed:false
+168 silly fetch manifest @img/sharp-linuxmusl-arm64@0.34.5
+169 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 cache-miss
+170 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-x64 152ms (cache miss)
+171 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 set size:undefined disposed:false
+172 silly fetch manifest @img/sharp-linuxmusl-x64@0.34.5
+173 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 cache-miss
+174 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 500ms (cache miss)
+175 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 set size:undefined disposed:false
+176 silly fetch manifest @img/sharp-wasm32@0.34.5
+177 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 cache-miss
+178 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 175ms (cache miss)
+179 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 set size:undefined disposed:false
+180 silly fetch manifest @img/sharp-win32-arm64@0.34.5
+181 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 cache-miss
+182 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 141ms (cache miss)
+183 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 set size:undefined disposed:false
+184 silly fetch manifest @img/sharp-win32-ia32@0.34.5
+185 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 cache-miss
+186 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-ppc64 406ms (cache miss)
+187 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 set size:undefined disposed:false
+188 silly fetch manifest @img/sharp-win32-x64@0.34.5
+189 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 cache-miss
+190 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-s390x 423ms (cache miss)
+191 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x set size:undefined disposed:false
+192 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-x64 140ms (cache miss)
+193 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 set size:undefined disposed:false
+194 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-wasm32 403ms (cache miss)
+195 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 set size:undefined disposed:false
+196 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 925ms (cache miss)
+197 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 set size:undefined disposed:false
+198 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-ia32 406ms (cache miss)
+199 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 set size:undefined disposed:false
+200 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-riscv64 923ms (cache miss)
+201 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 set size:undefined disposed:false
+202 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-arm64 1059ms (cache miss)
+203 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 set size:undefined disposed:false
+204 silly placeDep ROOT @img/colour@1.0.0 OK for: sharp@0.34.5 want: ^1.0.0
+205 silly placeDep ROOT @img/sharp-darwin-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+206 silly placeDep ROOT @img/sharp-darwin-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+207 silly placeDep ROOT @img/sharp-libvips-darwin-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+208 silly placeDep ROOT @img/sharp-libvips-darwin-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+209 silly placeDep ROOT @img/sharp-libvips-linux-arm@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+210 silly placeDep ROOT @img/sharp-libvips-linux-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+211 silly placeDep ROOT @img/sharp-libvips-linux-ppc64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+212 silly placeDep ROOT @img/sharp-libvips-linux-riscv64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+213 silly placeDep ROOT @img/sharp-libvips-linux-s390x@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+214 silly placeDep ROOT @img/sharp-libvips-linux-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+215 silly placeDep ROOT @img/sharp-libvips-linuxmusl-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+216 silly placeDep ROOT @img/sharp-libvips-linuxmusl-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+217 silly placeDep ROOT @img/sharp-linux-arm@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+218 silly placeDep ROOT @img/sharp-linux-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+219 silly placeDep ROOT @img/sharp-linux-ppc64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+220 silly placeDep ROOT @img/sharp-linux-riscv64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+221 silly placeDep ROOT @img/sharp-linux-s390x@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+222 silly placeDep ROOT @img/sharp-linux-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+223 silly placeDep ROOT @img/sharp-linuxmusl-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+224 silly placeDep ROOT @img/sharp-linuxmusl-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+225 silly placeDep ROOT @img/sharp-wasm32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+226 silly placeDep ROOT @img/sharp-win32-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+227 silly placeDep ROOT @img/sharp-win32-ia32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+228 silly placeDep ROOT @img/sharp-win32-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+229 silly placeDep ROOT detect-libc@2.1.2 OK for: sharp@0.34.5 want: ^2.1.2
+230 silly placeDep ROOT semver@7.7.3 REPLACE for: sharp@0.34.5 want: ^7.7.3
+231 silly fetch manifest @emnapi/runtime@^1.7.0
+232 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime cache-miss
+233 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fruntime 1035ms (cache miss)
+234 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime set size:undefined disposed:false
+235 silly placeDep ROOT @emnapi/runtime@1.7.1 OK for: @img/sharp-wasm32@0.34.5 want: ^1.7.0
+236 silly reify mark retired [
+236 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@emnapi\\runtime'
+236 silly reify ]
+237 silly reify mark retired [
+237 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-darwin-arm64'
+237 silly reify ]
+238 silly reify mark retired [
+238 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-darwin-x64'
+238 silly reify ]
+239 silly reify mark retired [
+239 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+239 silly reify ]
+240 silly reify mark retired [
+240 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-darwin-x64'
+240 silly reify ]
+241 silly reify mark retired [
+241 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-arm'
+241 silly reify ]
+242 silly reify mark retired [
+242 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-arm64'
+242 silly reify ]
+243 silly reify mark retired [
+243 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-s390x'
+243 silly reify ]
+244 silly reify mark retired [
+244 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-x64'
+244 silly reify ]
+245 silly reify mark retired [
+245 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+245 silly reify ]
+246 silly reify mark retired [
+246 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+246 silly reify ]
+247 silly reify mark retired [
+247 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-arm'
+247 silly reify ]
+248 silly reify mark retired [
+248 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-arm64'
+248 silly reify ]
+249 silly reify mark retired [
+249 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-s390x'
+249 silly reify ]
+250 silly reify mark retired [
+250 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-x64'
+250 silly reify ]
+251 silly reify mark retired [
+251 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linuxmusl-arm64'
+251 silly reify ]
+252 silly reify mark retired [
+252 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linuxmusl-x64'
+252 silly reify ]
+253 silly reify mark retired [
+253 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-wasm32'
+253 silly reify ]
+254 silly reify mark retired [
+254 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-win32-ia32'
+254 silly reify ]
+255 silly reify mark retired [
+255 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-win32-x64'
+255 silly reify ]
+256 silly reify mark retired [
+256 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\env'
+256 silly reify ]
+257 silly reify mark retired [
+257 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-darwin-arm64'
+257 silly reify ]
+258 silly reify mark retired [
+258 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-darwin-x64'
+258 silly reify ]
+259 silly reify mark retired [
+259 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-arm64-gnu'
+259 silly reify ]
+260 silly reify mark retired [
+260 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-arm64-musl'
+260 silly reify ]
+261 silly reify mark retired [
+261 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-x64-gnu'
+261 silly reify ]
+262 silly reify mark retired [
+262 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-x64-musl'
+262 silly reify ]
+263 silly reify mark retired [
+263 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-win32-arm64-msvc'
+263 silly reify ]
+264 silly reify mark retired [
+264 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-win32-x64-msvc'
+264 silly reify ]
+265 silly reify mark retired [
+265 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@swc\\counter'
+265 silly reify ]
+266 silly reify mark retired [
+266 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\busboy'
+266 silly reify ]
+267 silly reify mark retired [
+267 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\color'
+267 silly reify ]
+268 silly reify mark retired [
+268 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\color-string'
+268 silly reify ]
+269 silly reify mark retired [
+269 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\detect-libc'
+269 silly reify ]
+270 silly reify mark retired [
+270 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\is-arrayish'
+270 silly reify ]
+271 silly reify mark retired [
+271 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\next',
+271 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\next',
+271 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\next.cmd',
+271 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\next.ps1'
+271 silly reify ]
+272 silly reify mark retired [
+272 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\semver',
+272 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\semver',
+272 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\semver.cmd',
+272 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\semver.ps1'
+272 silly reify ]
+273 silly reify mark retired [
+273 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\sharp'
+273 silly reify ]
+274 silly reify mark retired [
+274 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\simple-swizzle'
+274 silly reify ]
+275 silly reify mark retired [
+275 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\streamsearch'
+275 silly reify ]
+276 silly reify moves {
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@emnapi\\runtime': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@emnapi\\.runtime-la6rTIsh',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-darwin-arm64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-darwin-arm64-y420522I',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-darwin-x64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-darwin-x64-grhICr06',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-darwin-arm64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-libvips-darwin-arm64-bTtu4gqo',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-darwin-x64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-libvips-darwin-x64-36toGSg5',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-arm': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-libvips-linux-arm-ghOXm1WQ',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-arm64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-libvips-linux-arm64-EvLMmeM7',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-s390x': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-libvips-linux-s390x-c1c1i4Mf',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-x64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-libvips-linux-x64-YWXJGwGf',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-libvips-linuxmusl-arm64-ZSL4kFQh',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linuxmusl-x64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-libvips-linuxmusl-x64-2JkxsvNf',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-arm': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-linux-arm-tkBogCbK',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-arm64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-linux-arm64-8JahRMSl',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-s390x': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-linux-s390x-V5Lcf5eP',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-x64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-linux-x64-oAZlbvqQ',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linuxmusl-arm64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-linuxmusl-arm64-577JmuSY',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linuxmusl-x64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-linuxmusl-x64-UtS8Uyk1',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-wasm32': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-wasm32-B0oqgG8J',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-win32-ia32': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-win32-ia32-PhOekTjj',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-win32-x64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\.sharp-win32-x64-W8gmh5nd',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\env': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.env-ysdMtarI',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-darwin-arm64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.swc-darwin-arm64-iqOf5vQr',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-darwin-x64': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.swc-darwin-x64-ZB43wCUU',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-arm64-gnu': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.swc-linux-arm64-gnu-miQi46Ts',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-arm64-musl': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.swc-linux-arm64-musl-jQ98DORL',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-x64-gnu': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.swc-linux-x64-gnu-tCr4dYfK',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-x64-musl': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.swc-linux-x64-musl-qWOWrcFc',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-win32-arm64-msvc': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.swc-win32-arm64-msvc-8oAwt4an',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-win32-x64-msvc': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\.swc-win32-x64-msvc-pc4gN3bc',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@swc\\counter': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@swc\\.counter-4un9DdUu',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\busboy': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.busboy-ghki7mG3',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\color': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.color-kI4shoB5',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\color-string': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.color-string-XW33EYWE',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\detect-libc': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.detect-libc-VP1KApFj',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\is-arrayish': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.is-arrayish-jJfBro7j',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\next': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.next-H2xN0Gvx',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\next': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\.next-VvEwLhlO',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\next.cmd': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\.next.cmd-HviLN5BY',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\next.ps1': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\.next.ps1-0Rb1TZ6O',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\semver': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.semver-Oco20nfj',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\semver': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\.semver-H6pGqPUk',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\semver.cmd': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\.semver.cmd-Mj9RHwOT',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\semver.ps1': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.bin\\.semver.ps1-I4leEB6j',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\sharp': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.sharp-qioweNSe',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\simple-swizzle': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.simple-swizzle-DDleXmcX',
+276 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\streamsearch': 'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\.streamsearch-0xspjMT7'
+276 silly reify }
+277 silly audit bulk request {
+277 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+277 silly audit   '@babel/runtime': [ '7.26.0' ],
+277 silly audit   '@eslint-community/eslint-utils': [ '4.4.1' ],
+277 silly audit   'eslint-visitor-keys': [ '3.4.3', '4.2.0' ],
+277 silly audit   '@eslint-community/regexpp': [ '4.12.1' ],
+277 silly audit   '@eslint/config-array': [ '0.19.1' ],
+277 silly audit   '@eslint/core': [ '0.9.1' ],
+277 silly audit   '@eslint/eslintrc': [ '3.2.0' ],
+277 silly audit   '@eslint/js': [ '9.17.0' ],
+277 silly audit   '@eslint/object-schema': [ '2.1.5' ],
+277 silly audit   '@eslint/plugin-kit': [ '0.2.4' ],
+277 silly audit   '@humanfs/core': [ '0.19.1' ],
+277 silly audit   '@humanfs/node': [ '0.16.6' ],
+277 silly audit   '@humanwhocodes/retry': [ '0.3.1', '0.4.1' ],
+277 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+277 silly audit   '@isaacs/cliui': [ '8.0.2' ],
+277 silly audit   '@jridgewell/gen-mapping': [ '0.3.8' ],
+277 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+277 silly audit   '@jridgewell/set-array': [ '1.2.1' ],
+277 silly audit   '@jridgewell/source-map': [ '0.3.6' ],
+277 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.0' ],
+277 silly audit   '@jridgewell/trace-mapping': [ '0.3.25' ],
+277 silly audit   '@next/eslint-plugin-next': [ '15.1.2' ],
+277 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+277 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+277 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+277 silly audit   '@nolyfill/is-core-module': [ '1.0.39' ],
+277 silly audit   '@pkgjs/parseargs': [ '0.11.0' ],
+277 silly audit   '@radix-ui/primitive': [ '1.1.1' ],
+277 silly audit   '@radix-ui/react-collection': [ '1.1.1' ],
+277 silly audit   '@radix-ui/react-compose-refs': [ '1.1.1' ],
+277 silly audit   '@radix-ui/react-context': [ '1.1.1' ],
+277 silly audit   '@radix-ui/react-dialog': [ '1.1.4' ],
+277 silly audit   '@radix-ui/react-dismissable-layer': [ '1.1.3' ],
+277 silly audit   '@radix-ui/react-focus-guards': [ '1.1.1' ],
+277 silly audit   '@radix-ui/react-focus-scope': [ '1.1.1' ],
+277 silly audit   '@radix-ui/react-id': [ '1.1.0' ],
+277 silly audit   '@radix-ui/react-label': [ '2.1.1' ],
+277 silly audit   '@radix-ui/react-portal': [ '1.1.3' ],
+277 silly audit   '@radix-ui/react-presence': [ '1.1.2' ],
+277 silly audit   '@radix-ui/react-primitive': [ '2.0.1' ],
+277 silly audit   '@radix-ui/react-slot': [ '1.1.1' ],
+277 silly audit   '@radix-ui/react-toast': [ '1.2.4' ],
+277 silly audit   '@radix-ui/react-use-callback-ref': [ '1.1.0' ],
+277 silly audit   '@radix-ui/react-use-controllable-state': [ '1.1.0' ],
+277 silly audit   '@radix-ui/react-use-escape-keydown': [ '1.1.0' ],
+277 silly audit   '@radix-ui/react-use-layout-effect': [ '1.1.0' ],
+277 silly audit   '@radix-ui/react-visually-hidden': [ '1.1.1' ],
+277 silly audit   '@react-dnd/asap': [ '5.0.2' ],
+277 silly audit   '@react-dnd/invariant': [ '4.0.2' ],
+277 silly audit   '@react-dnd/shallowequal': [ '4.0.2' ],
+277 silly audit   '@rtsao/scc': [ '1.1.0' ],
+277 silly audit   '@rushstack/eslint-patch': [ '1.10.4' ],
+277 silly audit   '@shadcn/ui': [ '0.0.4' ],
+277 silly audit   chalk: [ '5.2.0', '4.1.2', '5.4.1' ],
+277 silly audit   commander: [ '10.0.1', '4.1.1', '2.20.3' ],
+277 silly audit   '@swc/helpers': [ '0.5.15' ],
+277 silly audit   '@types/eslint': [ '9.6.1' ],
+277 silly audit   '@types/eslint-scope': [ '3.7.7' ],
+277 silly audit   '@types/estree': [ '1.0.6' ],
+277 silly audit   '@types/json-schema': [ '7.0.15' ],
+277 silly audit   '@types/json5': [ '0.0.29' ],
+277 silly audit   '@types/node': [ '20.17.10' ],
+277 silly audit   '@types/react': [ '19.0.2' ],
+277 silly audit   '@types/react-dom': [ '19.0.2' ],
+277 silly audit   '@typescript-eslint/eslint-plugin': [ '8.18.2' ],
+277 silly audit   '@typescript-eslint/parser': [ '8.18.2' ],
+277 silly audit   '@typescript-eslint/scope-manager': [ '8.18.2' ],
+277 silly audit   '@typescript-eslint/type-utils': [ '8.18.2' ],
+277 silly audit   '@typescript-eslint/types': [ '8.18.2' ],
+277 silly audit   '@typescript-eslint/typescript-estree': [ '8.18.2' ],
+277 silly audit   'brace-expansion': [ '2.0.1', '1.1.11' ],
+277 silly audit   'fast-glob': [ '3.3.2', '3.3.1' ],
+277 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+277 silly audit   minimatch: [ '9.0.5', '3.1.2' ],
+277 silly audit   '@typescript-eslint/utils': [ '8.18.2' ],
+277 silly audit   '@typescript-eslint/visitor-keys': [ '8.18.2' ],
+277 silly audit   '@webassemblyjs/ast': [ '1.14.1' ],
+277 silly audit   '@webassemblyjs/floating-point-hex-parser': [ '1.13.2' ],
+277 silly audit   '@webassemblyjs/helper-api-error': [ '1.13.2' ],
+277 silly audit   '@webassemblyjs/helper-buffer': [ '1.14.1' ],
+277 silly audit   '@webassemblyjs/helper-numbers': [ '1.13.2' ],
+277 silly audit   '@webassemblyjs/helper-wasm-bytecode': [ '1.13.2' ],
+277 silly audit   '@webassemblyjs/helper-wasm-section': [ '1.14.1' ],
+277 silly audit   '@webassemblyjs/ieee754': [ '1.13.2' ],
+277 silly audit   '@webassemblyjs/leb128': [ '1.13.2' ],
+277 silly audit   '@webassemblyjs/utf8': [ '1.13.2' ],
+277 silly audit   '@webassemblyjs/wasm-edit': [ '1.14.1' ],
+277 silly audit   '@webassemblyjs/wasm-gen': [ '1.14.1' ],
+277 silly audit   '@webassemblyjs/wasm-opt': [ '1.14.1' ],
+277 silly audit   '@webassemblyjs/wasm-parser': [ '1.14.1' ],
+277 silly audit   '@webassemblyjs/wast-printer': [ '1.14.1' ],
+277 silly audit   '@xtuc/ieee754': [ '1.2.0' ],
+277 silly audit   '@xtuc/long': [ '4.2.2' ],
+277 silly audit   acorn: [ '8.14.0' ],
+277 silly audit   'acorn-jsx': [ '5.3.2' ],
+277 silly audit   ajv: [ '6.12.6', '8.17.1' ],
+277 silly audit   'ajv-formats': [ '2.1.1' ],
+277 silly audit   'json-schema-traverse': [ '1.0.0', '0.4.1' ],
+277 silly audit   'ajv-keywords': [ '3.5.2', '5.1.0' ],
+277 silly audit   'ansi-regex': [ '6.1.0', '5.0.1' ],
+277 silly audit   'ansi-styles': [ '4.3.0', '6.2.1' ],
+277 silly audit   'any-promise': [ '1.3.0' ],
+277 silly audit   anymatch: [ '3.1.3' ],
+277 silly audit   arg: [ '5.0.2' ],
+277 silly audit   argparse: [ '2.0.1' ],
+277 silly audit   'aria-hidden': [ '1.2.4' ],
+277 silly audit   'aria-query': [ '5.3.2' ],
+277 silly audit   'array-buffer-byte-length': [ '1.0.2' ],
+277 silly audit   'array-includes': [ '3.1.8' ],
+277 silly audit   'array.prototype.findlast': [ '1.2.5' ],
+277 silly audit   'array.prototype.findlastindex': [ '1.2.5' ],
+277 silly audit   'array.prototype.flat': [ '1.3.3' ],
+277 silly audit   'array.prototype.flatmap': [ '1.3.3' ],
+277 silly audit   'array.prototype.tosorted': [ '1.1.4' ],
+277 silly audit   'arraybuffer.prototype.slice': [ '1.0.4' ],
+277 silly audit   asn1: [ '0.1.11' ],
+277 silly audit   'assert-plus': [ '0.1.2' ],
+277 silly audit   'ast-types-flow': [ '0.0.8' ],
+277 silly audit   async: [ '0.2.10' ],
+277 silly audit   asynckit: [ '0.4.0' ],
+277 silly audit   'available-typed-arrays': [ '1.0.7' ],
+277 silly audit   'aws-sign': [ '0.3.0' ],
+277 silly audit   'axe-core': [ '4.10.2' ],
+277 silly audit   axios: [ '1.7.9' ],
+277 silly audit   'axobject-query': [ '4.1.0' ],
+277 silly audit   'balanced-match': [ '1.0.2' ],
+277 silly audit   'base64-js': [ '1.5.1' ],
+277 silly audit   'big.js': [ '5.2.2' ],
+277 silly audit   'binary-extensions': [ '2.3.0' ],
+277 silly audit   bl: [ '5.1.0' ],
+277 silly audit   boom: [ '0.4.2' ],
+277 silly audit   hoek: [ '0.9.1', '0.8.5' ],
+277 silly audit   braces: [ '3.0.3' ],
+277 silly audit   browserslist: [ '4.24.3' ],
+277 silly audit   buffer: [ '6.0.3' ],
+277 silly audit   'buffer-from': [ '1.1.2' ],
+277 silly audit   'call-bind': [ '1.0.8' ],
+277 silly audit   'call-bind-apply-helpers': [ '1.0.1' ],
+277 silly audit   'call-bound': [ '1.0.3' ],
+277 silly audit   callsites: [ '3.1.0' ],
+277 silly audit   'camelcase-css': [ '2.0.1' ],
+277 silly audit   'caniuse-lite': [ '1.0.30001690' ],
+277 silly audit   'chess-analysis-api': [ '1.1.3' ],
+277 silly audit   'chess.js': [ '0.12.1', '1.0.0-beta.8' ],
+277 silly audit   chokidar: [ '3.6.0' ],
+277 silly audit   'chrome-trace-event': [ '1.0.4' ],
+277 silly audit   'class-variance-authority': [ '0.7.1' ],
+277 silly audit   'cli-cursor': [ '4.0.0' ],
+277 silly audit   'cli-spinners': [ '2.9.2' ],
+277 silly audit   'client-only': [ '0.0.1' ],
+277 silly audit   clone: [ '1.0.4' ],
+277 silly audit   clsx: [ '2.1.1' ],
+277 silly audit   cn: [ '0.1.1' ],
+277 silly audit   'color-convert': [ '2.0.1' ],
+277 silly audit   'color-name': [ '1.1.4' ],
+277 silly audit   'combined-stream': [ '1.0.8', '0.0.7' ],
+277 silly audit   'concat-map': [ '0.0.1' ],
+277 silly audit   'cookie-jar': [ '0.3.0' ],
+277 silly audit   'cross-spawn': [ '7.0.6' ],
+277 silly audit   cryptiles: [ '0.2.2' ],
+277 silly audit   cssesc: [ '3.0.0' ],
+277 silly audit   csstype: [ '3.1.3' ],
+277 silly audit   ctype: [ '0.5.2' ],
+277 silly audit   'damerau-levenshtein': [ '1.0.8' ],
+277 silly audit   'data-uri-to-buffer': [ '4.0.1' ],
+277 silly audit   'data-view-buffer': [ '1.0.2' ],
+277 silly audit   'data-view-byte-length': [ '1.0.2' ],
+277 silly audit   'data-view-byte-offset': [ '1.0.1' ],
+277 silly audit   debug: [ '4.4.0', '3.2.7' ],
+277 silly audit   'deep-is': [ '0.1.4' ],
+277 silly audit   defaults: [ '1.0.4' ],
+277 silly audit   'define-data-property': [ '1.1.4' ],
+277 silly audit   'define-properties': [ '1.2.1' ],
+277 silly audit   'delayed-stream': [ '1.0.0', '0.0.5' ],
+277 silly audit   'detect-node-es': [ '1.1.0' ],
+277 silly audit   didyoumean: [ '1.2.2' ],
+277 silly audit   dlv: [ '1.1.3' ],
+277 silly audit   'dnd-core': [ '16.0.1' ],
+277 silly audit   doctrine: [ '2.1.0' ],
+277 silly audit   'dunder-proto': [ '1.0.1' ],
+277 silly audit   eastasianwidth: [ '0.2.0' ],
+277 silly audit   'electron-to-chromium': [ '1.5.76' ],
+277 silly audit   'emoji-regex': [ '9.2.2', '8.0.0' ],
+277 silly audit   'emojis-list': [ '3.0.0' ],
+277 silly audit   'enhanced-resolve': [ '5.18.0' ],
+277 silly audit   'es-abstract': [ '1.23.7' ],
+277 silly audit   'es-define-property': [ '1.0.1' ],
+277 silly audit   'es-errors': [ '1.3.0' ],
+277 silly audit   'es-iterator-helpers': [ '1.2.1' ],
+277 silly audit   'es-module-lexer': [ '1.6.0' ],
+277 silly audit   'es-object-atoms': [ '1.0.0' ],
+277 silly audit   'es-set-tostringtag': [ '2.0.3' ],
+277 silly audit   'es-shim-unscopables': [ '1.0.2' ],
+277 silly audit   'es-to-primitive': [ '1.3.0' ],
+277 silly audit   escalade: [ '3.2.0' ],
+277 silly audit   'escape-string-regexp': [ '4.0.0' ],
+277 silly audit   eslint: [ '9.17.0' ],
+277 silly audit   'eslint-config-next': [ '15.1.2' ],
+277 silly audit   'eslint-import-resolver-node': [ '0.3.9' ],
+277 silly audit   'eslint-import-resolver-typescript': [ '3.7.0' ],
+277 silly audit   'eslint-module-utils': [ '2.12.0' ],
+277 silly audit   'eslint-plugin-import': [ '2.31.0' ],
+277 silly audit   semver: [ '6.3.1', '7.7.3' ],
+277 silly audit   'eslint-plugin-jsx-a11y': [ '6.10.2' ],
+277 silly audit   'eslint-plugin-react': [ '7.37.3' ],
+277 silly audit   'eslint-plugin-react-hooks': [ '5.1.0' ],
+277 silly audit   resolve: [ '2.0.0-next.5', '1.22.10' ],
+277 silly audit   'eslint-scope': [ '8.2.0', '5.1.1' ],
+277 silly audit   espree: [ '10.3.0' ],
+277 silly audit   esquery: [ '1.6.0' ],
+277 silly audit   esrecurse: [ '4.3.0' ],
+277 silly audit   estraverse: [ '5.3.0', '4.3.0' ],
+277 silly audit   esutils: [ '2.0.3' ],
+277 silly audit   events: [ '3.3.0' ],
+277 silly audit   execa: [ '7.2.0' ],
+277 silly audit   'signal-exit': [ '3.0.7', '4.1.0' ],
+277 silly audit   'fast-deep-equal': [ '3.1.3' ],
+277 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+277 silly audit   'fast-levenshtein': [ '2.0.6' ],
+277 silly audit   'fast-uri': [ '3.0.3' ],
+277 silly audit   fastq: [ '1.18.0' ],
+277 silly audit   'fetch-blob': [ '3.2.0' ],
+277 silly audit   'file-entry-cache': [ '8.0.0' ],
+277 silly audit   'fill-range': [ '7.1.1' ],
+277 silly audit   'find-up': [ '5.0.0' ],
+277 silly audit   'flat-cache': [ '4.0.1' ],
+277 silly audit   flatted: [ '3.3.2' ],
+277 silly audit   'follow-redirects': [ '1.15.9' ],
+277 silly audit   'for-each': [ '0.3.3' ],
+277 silly audit   'foreground-child': [ '3.3.0' ],
+277 silly audit   'forever-agent': [ '0.5.2' ],
+277 silly audit   'form-data': [ '4.0.1', '0.0.8' ],
+277 silly audit   'formdata-polyfill': [ '4.0.10' ],
+277 silly audit   'framer-motion': [ '11.15.0' ],
+277 silly audit   'fs-extra': [ '11.2.0' ],
+277 silly audit   fsevents: [ '2.3.3' ],
+277 silly audit   'function-bind': [ '1.1.2' ],
+277 silly audit   'function.prototype.name': [ '1.1.8' ],
+277 silly audit   'functions-have-names': [ '1.2.3' ],
+277 silly audit   'get-intrinsic': [ '1.2.6' ],
+277 silly audit   'get-nonce': [ '1.0.1' ],
+277 silly audit   'get-stream': [ '6.0.1' ],
+277 silly audit   'get-symbol-description': [ '1.1.0' ],
+277 silly audit   'get-tsconfig': [ '4.8.1' ],
+277 silly audit   glob: [ '10.4.5' ],
+277 silly audit   'glob-to-regexp': [ '0.4.1' ],
+277 silly audit   globals: [ '14.0.0' ],
+277 silly audit   globalthis: [ '1.0.4' ],
+277 silly audit   gopd: [ '1.2.0' ],
+277 silly audit   'graceful-fs': [ '4.2.11' ],
+277 silly audit   graphemer: [ '1.4.0' ],
+277 silly audit   'has-bigints': [ '1.1.0' ],
+277 silly audit   'has-flag': [ '4.0.0' ],
+277 silly audit   'has-property-descriptors': [ '1.0.2' ],
+277 silly audit   'has-proto': [ '1.2.0' ],
+277 silly audit   'has-symbols': [ '1.1.0' ],
+277 silly audit   'has-tostringtag': [ '1.0.2' ],
+277 silly audit   hasown: [ '2.0.2' ],
+277 silly audit   hawk: [ '0.13.1' ],
+277 silly audit   'hoist-non-react-statics': [ '3.3.2' ],
+277 silly audit   'http-signature': [ '0.9.11' ],
+277 silly audit   'human-signals': [ '4.3.1' ],
+277 silly audit   ieee754: [ '1.2.1' ],
+277 silly audit   ignore: [ '5.3.2' ],
+277 silly audit   'import-fresh': [ '3.3.0' ],
+277 silly audit   imurmurhash: [ '0.1.4' ],
+277 silly audit   inherits: [ '2.0.4' ],
+277 silly audit   'internal-slot': [ '1.1.0' ],
+277 silly audit   'is-array-buffer': [ '3.0.5' ],
+277 silly audit   'is-async-function': [ '2.0.0' ],
+277 silly audit   'is-bigint': [ '1.1.0' ],
+277 silly audit   'is-binary-path': [ '2.1.0' ],
+277 silly audit   'is-boolean-object': [ '1.2.1' ],
+277 silly audit   'is-bun-module': [ '1.3.0' ],
+277 silly audit   'is-callable': [ '1.2.7' ],
+277 silly audit   'is-core-module': [ '2.16.1' ],
+277 silly audit   'is-data-view': [ '1.0.2' ],
+277 silly audit   'is-date-object': [ '1.1.0' ],
+277 silly audit   'is-extglob': [ '2.1.1' ],
+277 silly audit   'is-finalizationregistry': [ '1.1.1' ],
+277 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+277 silly audit   'is-generator-function': [ '1.0.10' ],
+277 silly audit   'is-glob': [ '4.0.3' ],
+277 silly audit   'is-interactive': [ '2.0.0' ],
+277 silly audit   'is-map': [ '2.0.3' ],
+277 silly audit   'is-number': [ '7.0.0' ],
+277 silly audit   'is-number-object': [ '1.1.1' ],
+277 silly audit   'is-regex': [ '1.2.1' ],
+277 silly audit   'is-set': [ '2.0.3' ],
+277 silly audit   'is-shared-array-buffer': [ '1.0.4' ],
+277 silly audit   'is-stream': [ '3.0.0' ],
+277 silly audit   'is-string': [ '1.1.1' ],
+277 silly audit   'is-symbol': [ '1.1.1' ],
+277 silly audit   'is-typed-array': [ '1.1.15' ],
+277 silly audit   'is-unicode-supported': [ '1.3.0' ],
+277 silly audit   'is-weakmap': [ '2.0.2' ],
+277 silly audit   'is-weakref': [ '1.1.0' ],
+277 silly audit   'is-weakset': [ '2.0.4' ],
+277 silly audit   isarray: [ '2.0.5' ],
+277 silly audit   isexe: [ '2.0.0' ],
+277 silly audit   'isomorphic-fetch': [ '3.0.0' ],
+277 silly audit   'node-fetch': [ '2.7.0', '3.3.2' ],
+277 silly audit   'iterator.prototype': [ '1.1.4' ],
+277 silly audit   jackspeak: [ '3.4.3' ],
+277 silly audit   'jest-worker': [ '27.5.1' ],
+277 silly audit   'supports-color': [ '8.1.1', '7.2.0' ],
+277 silly audit   jiti: [ '1.21.7' ],
+277 silly audit   'js-tokens': [ '4.0.0' ],
+277 silly audit   'js-yaml': [ '4.1.0' ],
+277 silly audit   'json-buffer': [ '3.0.1' ],
+277 silly audit   'json-parse-even-better-errors': [ '2.3.1' ],
+277 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+277 silly audit   'json-stringify-safe': [ '4.0.0' ],
+277 silly audit   json5: [ '1.0.2', '2.2.3' ],
+277 silly audit   jsonfile: [ '6.1.0' ],
+277 silly audit   'jsx-ast-utils': [ '3.3.5' ],
+277 silly audit   keyv: [ '4.5.4' ],
+277 silly audit   kleur: [ '3.0.3' ],
+277 silly audit   'language-subtag-registry': [ '0.3.23' ],
+277 silly audit   'language-tags': [ '1.0.9' ],
+277 silly audit   levn: [ '0.4.1' ],
+277 silly audit   lilconfig: [ '3.1.3' ],
+277 silly audit   'lines-and-columns': [ '1.2.4' ],
+277 silly audit   'loader-runner': [ '4.3.0' ],
+277 silly audit   'loader-utils': [ '2.0.4' ],
+277 silly audit   'locate-path': [ '6.0.0' ],
+277 silly audit   'lodash.merge': [ '4.6.2' ],
+277 silly audit   'log-symbols': [ '5.1.0' ],
+277 silly audit   'loose-envify': [ '1.4.0' ],
+277 silly audit   'lru-cache': [ '10.4.3' ],
+277 silly audit   'lucide-react': [ '0.469.0' ],
+277 silly audit   'math-intrinsics': [ '1.1.0' ],
+277 silly audit   'merge-stream': [ '2.0.0' ],
+277 silly audit   merge2: [ '1.4.1' ],
+277 silly audit   micromatch: [ '4.0.8' ],
+277 silly audit   mime: [ '1.2.11' ],
+277 silly audit   'mime-db': [ '1.52.0' ],
+277 silly audit   'mime-types': [ '2.1.35' ],
+277 silly audit   'mimic-fn': [ '4.0.0', '2.1.0' ],
+277 silly audit   minimist: [ '1.2.8' ],
+277 silly audit   minipass: [ '7.1.2' ],
+277 silly audit   'motion-dom': [ '11.14.3' ],
+277 silly audit   'motion-utils': [ '11.14.3' ],
+277 silly audit   ms: [ '2.1.3' ],
+277 silly audit   mz: [ '2.7.0' ],
+277 silly audit   nanoid: [ '3.3.8' ],
+277 silly audit   'natural-compare': [ '1.4.0' ],
+277 silly audit   'neo-async': [ '2.6.2' ],
+277 silly audit   postcss: [ '8.4.49', '8.4.31' ],
+277 silly audit   'node-domexception': [ '1.0.0' ],
+277 silly audit   'node-releases': [ '2.0.19' ],
+277 silly audit   'node-uuid': [ '1.4.8' ],
+277 silly audit   'normalize-path': [ '3.0.0' ],
+277 silly audit   'npm-run-path': [ '5.3.0' ],
+277 silly audit   'path-key': [ '4.0.0', '3.1.1' ],
+277 silly audit   'oauth-sign': [ '0.3.0' ],
+277 silly audit   'object-assign': [ '4.1.1' ],
+277 silly audit   'object-hash': [ '3.0.0' ],
+277 silly audit   'object-inspect': [ '1.13.3' ],
+277 silly audit   'object-keys': [ '1.1.1' ],
+277 silly audit   'object.assign': [ '4.1.7' ],
+277 silly audit   'object.entries': [ '1.1.8' ],
+277 silly audit   'object.fromentries': [ '2.0.8' ],
+277 silly audit   'object.groupby': [ '1.0.3' ],
+277 silly audit   'object.values': [ '1.2.1' ],
+277 silly audit   onetime: [ '6.0.0', '5.1.2' ],
+277 silly audit   optionator: [ '0.9.4' ],
+277 silly audit   ora: [ '6.3.1' ],
+277 silly audit   'p-limit': [ '3.1.0' ],
+277 silly audit   'p-locate': [ '5.0.0' ],
+277 silly audit   'package-json-from-dist': [ '1.0.1' ],
+277 silly audit   'parent-module': [ '1.0.1' ],
+277 silly audit   'path-exists': [ '4.0.0' ],
+277 silly audit   'path-parse': [ '1.0.7' ],
+277 silly audit   'path-scurry': [ '1.11.1' ],
+277 silly audit   'pgn-parser': [ '2.2.0' ],
+277 silly audit   picocolors: [ '1.1.1' ],
+277 silly audit   picomatch: [ '2.3.1' ],
+277 silly audit   pify: [ '2.3.0' ],
+277 silly audit   pirates: [ '4.0.6' ],
+277 silly audit   'possible-typed-array-names': [ '1.0.0' ],
+277 silly audit   'postcss-import': [ '15.1.0' ],
+277 silly audit   'postcss-js': [ '4.0.1' ],
+277 silly audit   'postcss-load-config': [ '4.0.2' ],
+277 silly audit   'postcss-nested': [ '6.2.0' ],
+277 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+277 silly audit   'postcss-value-parser': [ '4.2.0' ],
+277 silly audit   'prelude-ls': [ '1.2.1' ],
+277 silly audit   prompts: [ '2.4.2' ],
+277 silly audit   'prop-types': [ '15.8.1' ],
+277 silly audit   'proxy-from-env': [ '1.1.0' ],
+277 silly audit   punycode: [ '2.3.1' ],
+277 silly audit   qs: [ '0.6.6' ],
+277 silly audit   'queue-microtask': [ '1.2.3' ],
+277 silly audit   randombytes: [ '2.1.0' ],
+277 silly audit   react: [ '19.0.0' ],
+277 silly audit   'react-chessboard': [ '4.7.2' ],
+277 silly audit   'react-dnd': [ '16.0.1' ],
+277 silly audit   'react-dnd-html5-backend': [ '16.0.1' ],
+277 silly audit   'react-dnd-touch-backend': [ '16.0.1' ],
+277 silly audit   'react-dom': [ '19.0.0' ],
+277 silly audit   'react-icons': [ '5.4.0' ],
+277 silly audit   'react-is': [ '16.13.1' ],
+277 silly audit   'react-remove-scroll': [ '2.6.2' ],
+277 silly audit   'react-remove-scroll-bar': [ '2.3.8' ],
+277 silly audit   'react-style-singleton': [ '2.2.3' ],
+277 silly audit   'react-toastify': [ '11.0.2' ],
+277 silly audit   'read-cache': [ '1.0.0' ],
+277 silly audit   'readable-stream': [ '3.6.2' ],
+277 silly audit   readdirp: [ '3.6.0' ],
+277 silly audit   redux: [ '4.2.1' ],
+277 silly audit   'reflect.getprototypeof': [ '1.0.9' ],
+277 silly audit   'regenerator-runtime': [ '0.14.1' ],
+277 silly audit   'regexp.prototype.flags': [ '1.5.3' ],
+277 silly audit   request: [ '2.21.0' ],
+277 silly audit   'require-from-string': [ '2.0.2' ],
+277 silly audit   'resolve-from': [ '4.0.0' ],
+277 silly audit   'resolve-pkg-maps': [ '1.0.0' ],
+277 silly audit   'restore-cursor': [ '4.0.0' ],
+277 silly audit   reusify: [ '1.0.4' ],
+277 silly audit   'run-parallel': [ '1.2.0' ],
+277 silly audit   'safe-array-concat': [ '1.1.3' ],
+277 silly audit   'safe-buffer': [ '5.2.1' ],
+277 silly audit   'safe-regex-test': [ '1.1.0' ],
+277 silly audit   scheduler: [ '0.25.0' ],
+277 silly audit   'schema-utils': [ '3.3.0', '4.3.0' ],
+277 silly audit   'serialize-javascript': [ '6.0.2' ],
+277 silly audit   'set-function-length': [ '1.2.2' ],
+277 silly audit   'set-function-name': [ '2.0.2' ],
+277 silly audit   'shebang-command': [ '2.0.0' ],
+277 silly audit   'shebang-regex': [ '3.0.0' ],
+277 silly audit   'side-channel': [ '1.1.0' ],
+277 silly audit   'side-channel-list': [ '1.0.0' ],
+277 silly audit   'side-channel-map': [ '1.0.1' ],
+277 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+277 silly audit   sisteransi: [ '1.0.5' ],
+277 silly audit   sntp: [ '0.2.4' ],
+277 silly audit   'source-map': [ '0.6.1' ],
+277 silly audit   'source-map-js': [ '1.2.1' ],
+277 silly audit   'source-map-support': [ '0.5.21' ],
+277 silly audit   'stable-hash': [ '0.0.4' ],
+277 silly audit   'stdin-discarder': [ '0.1.0' ],
+277 silly audit   stockfish: [ '11.0.0' ],
+277 silly audit   string: [ '1.4.0' ],
+277 silly audit   string_decoder: [ '1.3.0' ],
+277 silly audit   'string-width': [ '5.1.2', '4.2.3' ],
+277 silly audit   'strip-ansi': [ '6.0.1', '7.1.0' ],
+277 silly audit   'string.prototype.includes': [ '2.0.1' ],
+277 silly audit   'string.prototype.matchall': [ '4.0.12' ],
+277 silly audit   'string.prototype.repeat': [ '1.0.0' ],
+277 silly audit   'string.prototype.trim': [ '1.2.10' ],
+277 silly audit   'string.prototype.trimend': [ '1.0.9' ],
+277 silly audit   'string.prototype.trimstart': [ '1.0.8' ],
+277 silly audit   'strip-bom': [ '3.0.0' ],
+277 silly audit   'strip-final-newline': [ '3.0.0' ],
+277 silly audit   'strip-json-comments': [ '3.1.1' ],
+277 silly audit   'styled-jsx': [ '5.1.6' ],
+277 silly audit   sucrase: [ '3.35.0' ],
+277 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+277 silly audit   'tailwind-merge': [ '2.6.0' ],
+277 silly audit   tailwindcss: [ '3.4.17' ],
+277 silly audit   'tailwindcss-animate': [ '1.0.7' ],
+277 silly audit   tapable: [ '2.2.1' ],
+277 silly audit   terser: [ '5.37.0' ],
+277 silly audit   'terser-webpack-plugin': [ '5.3.11' ],
+277 silly audit   thenify: [ '3.3.1' ],
+277 silly audit   'thenify-all': [ '1.6.0' ],
+277 silly audit   'to-regex-range': [ '5.0.1' ],
+277 silly audit   tr46: [ '0.0.3' ],
+277 silly audit   'ts-api-utils': [ '1.4.3' ],
+277 silly audit   'ts-interface-checker': [ '0.1.13' ],
+277 silly audit   'tsconfig-paths': [ '3.15.0' ],
+277 silly audit   tslib: [ '2.8.1' ],
+277 silly audit   'tunnel-agent': [ '0.3.0' ],
+277 silly audit   'type-check': [ '0.4.0' ],
+277 silly audit   'typed-array-buffer': [ '1.0.3' ],
+277 silly audit   'typed-array-byte-length': [ '1.0.3' ],
+277 silly audit   'typed-array-byte-offset': [ '1.0.4' ],
+277 silly audit   'typed-array-length': [ '1.0.7' ],
+277 silly audit   typescript: [ '5.7.2' ],
+277 silly audit   'unbox-primitive': [ '1.1.0' ],
+277 silly audit   'undici-types': [ '6.19.8' ],
+277 silly audit   universalify: [ '2.0.1' ],
+277 silly audit   'update-browserslist-db': [ '1.1.1' ],
+277 silly audit   'uri-js': [ '4.4.1' ],
+277 silly audit   'use-callback-ref': [ '1.3.3' ],
+277 silly audit   'use-sidecar': [ '1.1.3' ],
+277 silly audit   'util-deprecate': [ '1.0.2' ],
+277 silly audit   watchpack: [ '2.4.2' ],
+277 silly audit   wcwidth: [ '1.0.1' ],
+277 silly audit   'web-streams-polyfill': [ '3.3.3' ],
+277 silly audit   'webidl-conversions': [ '3.0.1' ],
+277 silly audit   webpack: [ '5.97.1' ],
+277 silly audit   'webpack-sources': [ '3.2.3' ],
+277 silly audit   'whatwg-fetch': [ '3.6.20' ],
+277 silly audit   'whatwg-url': [ '5.0.0' ],
+277 silly audit   which: [ '2.0.2' ],
+277 silly audit   'which-boxed-primitive': [ '1.1.1' ],
+277 silly audit   'which-builtin-type': [ '1.2.1' ],
+277 silly audit   'which-collection': [ '1.0.2' ],
+277 silly audit   'which-typed-array': [ '1.1.18' ],
+277 silly audit   'word-wrap': [ '1.2.5' ],
+277 silly audit   'worker-loader': [ '3.0.8' ],
+277 silly audit   'wrap-ansi': [ '8.1.0', '7.0.0' ],
+277 silly audit   yaml: [ '2.6.1' ],
+277 silly audit   'yocto-queue': [ '0.1.0' ],
+277 silly audit   zod: [ '3.24.1' ],
+277 silly audit   next: [ '16.0.10' ],
+277 silly audit   '@next/env': [ '16.0.10' ],
+277 silly audit   '@next/swc-darwin-arm64': [ '16.0.10' ],
+277 silly audit   '@next/swc-darwin-x64': [ '16.0.10' ],
+277 silly audit   '@next/swc-linux-arm64-gnu': [ '16.0.10' ],
+277 silly audit   '@next/swc-linux-arm64-musl': [ '16.0.10' ],
+277 silly audit   '@next/swc-linux-x64-gnu': [ '16.0.10' ],
+277 silly audit   '@next/swc-linux-x64-musl': [ '16.0.10' ],
+277 silly audit   '@next/swc-win32-arm64-msvc': [ '16.0.10' ],
+277 silly audit   '@next/swc-win32-x64-msvc': [ '16.0.10' ],
+277 silly audit   sharp: [ '0.34.5' ],
+277 silly audit   '@img/colour': [ '1.0.0' ],
+277 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+277 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+277 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+277 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+277 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+277 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+277 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+277 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+277 silly audit   'detect-libc': [ '2.1.2' ],
+277 silly audit   '@emnapi/runtime': [ '1.7.1' ]
+277 silly audit }
+278 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-win32-arm64
+279 silly reify mark deleted [
+279 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-win32-arm64'
+279 silly reify ]
+280 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-linux-riscv64
+281 silly reify mark deleted [
+281 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-riscv64'
+281 silly reify ]
+282 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-linux-ppc64
+283 silly reify mark deleted [
+283 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-ppc64'
+283 silly reify ]
+284 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-linux-riscv64
+285 silly reify mark deleted [
+285 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+285 silly reify ]
+286 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-linux-ppc64
+287 silly reify mark deleted [
+287 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+287 silly reify ]
+288 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@next\swc-win32-arm64-msvc
+289 silly reify mark deleted [
+289 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-win32-arm64-msvc'
+289 silly reify ]
+290 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@next\swc-linux-x64-musl
+291 silly reify mark deleted [
+291 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-x64-musl'
+291 silly reify ]
+292 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@next\swc-linux-x64-gnu
+293 silly reify mark deleted [
+293 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-x64-gnu'
+293 silly reify ]
+294 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@next\swc-linux-arm64-musl
+295 silly reify mark deleted [
+295 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-arm64-musl'
+295 silly reify ]
+296 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@next\swc-linux-arm64-gnu
+297 silly reify mark deleted [
+297 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-linux-arm64-gnu'
+297 silly reify ]
+298 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@next\swc-darwin-x64
+299 silly reify mark deleted [
+299 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-darwin-x64'
+299 silly reify ]
+300 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@next\swc-darwin-arm64
+301 silly reify mark deleted [
+301 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@next\\swc-darwin-arm64'
+301 silly reify ]
+302 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-win32-ia32
+303 silly reify mark deleted [
+303 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-win32-ia32'
+303 silly reify ]
+304 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-wasm32
+305 silly reify mark deleted [
+305 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-wasm32'
+305 silly reify ]
+306 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@emnapi\runtime
+307 silly reify mark deleted [
+307 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@emnapi\\runtime'
+307 silly reify ]
+308 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-linuxmusl-x64
+309 silly reify mark deleted [
+309 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linuxmusl-x64'
+309 silly reify ]
+310 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-linuxmusl-arm64
+311 silly reify mark deleted [
+311 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linuxmusl-arm64'
+311 silly reify ]
+312 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-linux-x64
+313 silly reify mark deleted [
+313 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-x64'
+313 silly reify ]
+314 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-linux-s390x
+315 silly reify mark deleted [
+315 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-s390x'
+315 silly reify ]
+316 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-linux-arm64
+317 silly reify mark deleted [
+317 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-arm64'
+317 silly reify ]
+318 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-linux-arm
+319 silly reify mark deleted [
+319 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-linux-arm'
+319 silly reify ]
+320 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-linuxmusl-x64
+321 silly reify mark deleted [
+321 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+321 silly reify ]
+322 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-linuxmusl-arm64
+323 silly reify mark deleted [
+323 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+323 silly reify ]
+324 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-linux-x64
+325 silly reify mark deleted [
+325 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-x64'
+325 silly reify ]
+326 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-linux-s390x
+327 silly reify mark deleted [
+327 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-s390x'
+327 silly reify ]
+328 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-linux-arm64
+329 silly reify mark deleted [
+329 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-arm64'
+329 silly reify ]
+330 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-linux-arm
+331 silly reify mark deleted [
+331 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-linux-arm'
+331 silly reify ]
+332 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-darwin-x64
+333 silly reify mark deleted [
+333 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-darwin-x64'
+333 silly reify ]
+334 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-libvips-darwin-arm64
+335 silly reify mark deleted [
+335 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+335 silly reify ]
+336 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-darwin-x64
+337 silly reify mark deleted [
+337 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-darwin-x64'
+337 silly reify ]
+338 verbose reify failed optional dependency C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main\node_modules\@img\sharp-darwin-arm64
+339 silly reify mark deleted [
+339 silly reify   'C:\\Users\\yashv\\Downloads\\Blunder-Buster-main\\Blunder-Buster-main\\node_modules\\@img\\sharp-darwin-arm64'
+339 silly reify ]
+340 http cache @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.0.0.tgz 0ms (cache hit)
+341 http cache semver@https://registry.npmjs.org/semver/-/semver-7.7.3.tgz 0ms (cache hit)
+342 http cache sharp@https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz 1ms (cache hit)
+343 http cache next@https://registry.npmjs.org/next/-/next-16.0.10.tgz 0ms (cache hit)
+344 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+345 http cache @next/env@https://registry.npmjs.org/@next/env/-/env-16.0.10.tgz 1ms (cache hit)
+346 http cache @next/swc-win32-x64-msvc@https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.0.10.tgz 0ms (cache hit)
+347 http cache @img/sharp-win32-x64@https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz 0ms (cache hit)
+348 silly tarball no local data for @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.0.0.tgz. Extracting by manifest.
+349 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.7.3.tgz. Extracting by manifest.
+350 silly tarball no local data for sharp@https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz. Extracting by manifest.
+351 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-16.0.10.tgz. Extracting by manifest.
+352 http cache @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.7.1.tgz 0ms (cache hit)
+353 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+354 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-16.0.10.tgz. Extracting by manifest.
+355 silly tarball no local data for @next/swc-win32-x64-msvc@https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.0.10.tgz. Extracting by manifest.
+356 silly tarball no local data for @img/sharp-win32-x64@https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz. Extracting by manifest.
+357 silly tarball no local data for @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.7.1.tgz. Extracting by manifest.
+358 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 233ms (cache miss)
+359 http fetch GET 200 https://registry.npmjs.org/@next/env/-/env-16.0.10.tgz 241ms (cache miss)
+360 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 484ms
+361 silly audit report {
+361 silly audit report   '@babel/runtime': [
+361 silly audit report     {
+361 silly audit report       id: 1104000,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-968p-4wvh-cqc8',
+361 silly audit report       title: 'Babel has inefficient RegExp complexity in generated code with .replace when transpiling named capturing groups',
+361 silly audit report       severity: 'moderate',
+361 silly audit report       vulnerable_versions: '<7.26.10',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   '@eslint/plugin-kit': [
+361 silly audit report     {
+361 silly audit report       id: 1106734,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-xffm-g5w8-qvg7',
+361 silly audit report       title: '@eslint/plugin-kit is vulnerable to Regular Expression Denial of Service attacks through ConfigCommentParser',
+361 silly audit report       severity: 'low',
+361 silly audit report       vulnerable_versions: '<0.3.4',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   'brace-expansion': [
+361 silly audit report     {
+361 silly audit report       id: 1105443,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-v6h2-p8h4-qcjw',
+361 silly audit report       title: 'brace-expansion Regular Expression Denial of Service vulnerability',
+361 silly audit report       severity: 'low',
+361 silly audit report       vulnerable_versions: '>=1.0.0 <=1.1.11',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1105444,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-v6h2-p8h4-qcjw',
+361 silly audit report       title: 'brace-expansion Regular Expression Denial of Service vulnerability',
+361 silly audit report       severity: 'low',
+361 silly audit report       vulnerable_versions: '>=2.0.0 <=2.0.1',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   axios: [
+361 silly audit report     {
+361 silly audit report       id: 1111035,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-jr5f-v2jv-69x6',
+361 silly audit report       title: 'axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '>=1.0.0 <1.8.2',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1108263,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-4hjh-wcwx-xvwj',
+361 silly audit report       title: 'Axios is vulnerable to DoS attack through lack of data size check',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '>=1.0.0 <1.12.0',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   hoek: [
+361 silly audit report     {
+361 silly audit report       id: 1105092,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-c429-5p7v-vgjp',
+361 silly audit report       title: 'hoek subject to prototype pollution via the clone function.',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<=6.1.3',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1105121,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-jp4x-w63m-7wgm',
+361 silly audit report       title: 'Prototype Pollution in hoek',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<4.2.1',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   'form-data': [
+361 silly audit report     {
+361 silly audit report       id: 1109538,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-fjxv-7rqg-78g4',
+361 silly audit report       title: 'form-data uses unsafe random function in form-data for choosing boundary',
+361 silly audit report       severity: 'critical',
+361 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.4',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1109540,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-fjxv-7rqg-78g4',
+361 silly audit report       title: 'form-data uses unsafe random function in form-data for choosing boundary',
+361 silly audit report       severity: 'critical',
+361 silly audit report       vulnerable_versions: '<2.5.4',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   glob: [
+361 silly audit report     {
+361 silly audit report       id: 1109842,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-5j98-mcp5-4vw2',
+361 silly audit report       title: 'glob CLI: Command injection via -c/--cmd executes matches with shell:true',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '>=10.2.0 <10.5.0',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   hawk: [
+361 silly audit report     {
+361 silly audit report       id: 1095062,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-44pw-h2cw-w3vq',
+361 silly audit report       title: 'Uncontrolled Resource Consumption in Hawk',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<9.0.1',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1091678,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-jcpv-g9rr-qxrc',
+361 silly audit report       title: 'Regular Expression Denial of Service in hawk',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<3.1.3',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   'http-signature': [
+361 silly audit report     {
+361 silly audit report       id: 1093592,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-q257-vv4p-fg92',
+361 silly audit report       title: 'Header Forgery in http-signature',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<0.10.0',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   'js-yaml': [
+361 silly audit report     {
+361 silly audit report       id: 1109802,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-mh29-5h37-fv8m',
+361 silly audit report       title: 'js-yaml has prototype pollution in merge (<<)',
+361 silly audit report       severity: 'moderate',
+361 silly audit report       vulnerable_versions: '>=4.0.0 <4.1.1',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   mime: [
+361 silly audit report     {
+361 silly audit report       id: 1093780,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-wrvr-8mpx-r7pp',
+361 silly audit report       title: 'mime Regular Expression Denial of Service when MIME lookup performed on untrusted user input',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<1.4.1',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   qs: [
+361 silly audit report     {
+361 silly audit report       id: 1104115,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-hrpp-h998-j3pp',
+361 silly audit report       title: 'qs vulnerable to Prototype Pollution',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<6.2.4',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1087527,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-gqgv-6jq5-jjj9',
+361 silly audit report       title: 'Prototype Pollution Protection Bypass in qs',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<6.0.4',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1090967,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-f9cm-p3w6-xvr3',
+361 silly audit report       title: 'Denial-of-Service Extended Event Loop Blocking in qs',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<1.0.0',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1091683,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-jjv7-qpx3-h62q',
+361 silly audit report       title: 'Denial-of-Service Memory Exhaustion in qs',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<1.0.0',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   request: [
+361 silly audit report     {
+361 silly audit report       id: 1096727,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-p8p7-x288-28g6',
+361 silly audit report       title: 'Server-Side Request Forgery in Request',
+361 silly audit report       severity: 'moderate',
+361 silly audit report       vulnerable_versions: '<=2.88.2',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     },
+361 silly audit report     {
+361 silly audit report       id: 1093762,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-7xfp-9c55-5vqj',
+361 silly audit report       title: 'Remote Memory Exposure in request',
+361 silly audit report       severity: 'moderate',
+361 silly audit report       vulnerable_versions: '>=2.2.6 <2.47.0',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   string: [
+361 silly audit report     {
+361 silly audit report       id: 1093806,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-g36h-6r4f-3mqp',
+361 silly audit report       title: 'Regular Expression Denial of Service in string package',
+361 silly audit report       severity: 'high',
+361 silly audit report       vulnerable_versions: '<=3.3.3',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ],
+361 silly audit report   'tunnel-agent': [
+361 silly audit report     {
+361 silly audit report       id: 1085744,
+361 silly audit report       url: 'https://github.com/advisories/GHSA-xc7v-wxcw-j472',
+361 silly audit report       title: 'Memory Exposure in tunnel-agent',
+361 silly audit report       severity: 'moderate',
+361 silly audit report       vulnerable_versions: '<0.6.0',
+361 silly audit report       cwe: [Array],
+361 silly audit report       cvss: [Object]
+361 silly audit report     }
+361 silly audit report   ]
+361 silly audit report }
+362 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fruntime cache-miss
+363 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fplugin-kit cache-miss
+364 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion cache-miss
+365 silly packumentCache corgi:https://registry.npmjs.org/axios cache-miss
+366 silly packumentCache corgi:https://registry.npmjs.org/hoek cache-miss
+367 silly packumentCache corgi:https://registry.npmjs.org/form-data cache-miss
+368 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+369 silly packumentCache corgi:https://registry.npmjs.org/hawk cache-miss
+370 silly packumentCache corgi:https://registry.npmjs.org/http-signature cache-miss
+371 silly packumentCache corgi:https://registry.npmjs.org/js-yaml cache-miss
+372 silly packumentCache corgi:https://registry.npmjs.org/mime cache-miss
+373 silly packumentCache corgi:https://registry.npmjs.org/qs cache-miss
+374 silly packumentCache corgi:https://registry.npmjs.org/request cache-miss
+375 silly packumentCache corgi:https://registry.npmjs.org/string cache-miss
+376 silly packumentCache corgi:https://registry.npmjs.org/tunnel-agent cache-miss
+377 http fetch GET 200 https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz 736ms (cache miss)
+378 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-7.7.3.tgz 785ms (cache miss)
+379 http fetch GET 200 https://registry.npmjs.org/@babel%2fruntime 391ms (cache revalidated)
+380 silly packumentCache corgi:https://registry.npmjs.org/@babel%2fruntime set size:218864 disposed:false
+381 http fetch GET 200 https://registry.npmjs.org/form-data 436ms (cache revalidated)
+382 silly packumentCache corgi:https://registry.npmjs.org/form-data set size:51426 disposed:false
+383 http fetch GET 200 https://registry.npmjs.org/axios 445ms (cache revalidated)
+384 silly packumentCache corgi:https://registry.npmjs.org/axios set size:262593 disposed:false
+385 http fetch GET 200 https://registry.npmjs.org/hoek 483ms (cache revalidated)
+386 silly packumentCache corgi:https://registry.npmjs.org/hoek set size:108254 disposed:false
+387 http fetch GET 200 https://registry.npmjs.org/brace-expansion 497ms (cache revalidated)
+388 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion set size:16192 disposed:false
+389 http fetch GET 200 https://registry.npmjs.org/tunnel-agent 638ms (cache revalidated)
+390 silly packumentCache corgi:https://registry.npmjs.org/tunnel-agent set size:4217 disposed:false
+391 http fetch GET 200 https://registry.npmjs.org/glob 690ms (cache revalidated)
+392 silly packumentCache corgi:https://registry.npmjs.org/glob set size:159574 disposed:false
+393 http fetch GET 200 https://registry.npmjs.org/js-yaml 691ms (cache revalidated)
+394 silly packumentCache corgi:https://registry.npmjs.org/js-yaml set size:58533 disposed:false
+395 http fetch GET 200 https://registry.npmjs.org/qs 691ms (cache revalidated)
+396 silly packumentCache corgi:https://registry.npmjs.org/qs set size:109860 disposed:false
+397 http fetch GET 200 https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.7.1.tgz 1153ms (cache miss)
+398 http fetch GET 200 https://registry.npmjs.org/@img/colour/-/colour-1.0.0.tgz 1200ms (cache miss)
+399 http fetch GET 200 https://registry.npmjs.org/request 825ms (cache revalidated)
+400 silly packumentCache corgi:https://registry.npmjs.org/request set size:129997 disposed:false
+401 http fetch GET 200 https://registry.npmjs.org/http-signature 878ms (cache revalidated)
+402 silly packumentCache corgi:https://registry.npmjs.org/http-signature set size:25024 disposed:false
+403 http fetch GET 200 https://registry.npmjs.org/string 922ms (cache revalidated)
+404 silly packumentCache corgi:https://registry.npmjs.org/string set size:24342 disposed:false
+405 http fetch GET 200 https://registry.npmjs.org/hawk 961ms (cache revalidated)
+406 silly packumentCache corgi:https://registry.npmjs.org/hawk set size:76484 disposed:false
+407 http fetch GET 200 https://registry.npmjs.org/mime 1081ms (cache revalidated)
+408 silly packumentCache corgi:https://registry.npmjs.org/mime set size:48115 disposed:false
+409 http fetch GET 200 https://registry.npmjs.org/@eslint%2fplugin-kit 1882ms (cache revalidated)
+410 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2fplugin-kit set size:16468 disposed:false
+411 silly packumentCache corgi:https://registry.npmjs.org/redux cache-miss
+412 http fetch GET 200 https://registry.npmjs.org/redux 216ms (cache revalidated)
+413 silly packumentCache corgi:https://registry.npmjs.org/redux set size:116281 disposed:false
+414 silly packumentCache corgi:https://registry.npmjs.org/eslint cache-miss
+415 http fetch GET 200 https://registry.npmjs.org/eslint 228ms (cache revalidated)
+416 silly packumentCache corgi:https://registry.npmjs.org/eslint set size:1114443 disposed:false
+417 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+418 http fetch GET 200 https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz 3034ms (cache miss)
+419 http fetch GET 200 https://registry.npmjs.org/minimatch 281ms (cache revalidated)
+420 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:145311 disposed:false
+421 silly packumentCache corgi:https://registry.npmjs.org/boom cache-miss
+422 silly packumentCache corgi:https://registry.npmjs.org/sntp cache-miss
+423 http fetch GET 200 https://registry.npmjs.org/boom 218ms (cache revalidated)
+424 silly packumentCache corgi:https://registry.npmjs.org/boom set size:64049 disposed:false
+425 http fetch GET 200 https://registry.npmjs.org/sntp 228ms (cache revalidated)
+426 silly packumentCache corgi:https://registry.npmjs.org/sntp set size:23314 disposed:false
+427 silly packumentCache corgi:https://registry.npmjs.org/sucrase cache-miss
+428 http fetch GET 200 https://registry.npmjs.org/sucrase 177ms (cache revalidated)
+429 silly packumentCache corgi:https://registry.npmjs.org/sucrase set size:163085 disposed:false
+430 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2feslintrc cache-miss
+431 http fetch GET 200 https://registry.npmjs.org/@eslint%2feslintrc 156ms (cache revalidated)
+432 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2feslintrc set size:80753 disposed:false
+433 silly packumentCache corgi:https://registry.npmjs.org/cn cache-miss
+434 http fetch GET 200 https://registry.npmjs.org/cn 978ms (cache revalidated)
+435 silly packumentCache corgi:https://registry.npmjs.org/cn set size:1133 disposed:false
+436 silly packumentCache corgi:https://registry.npmjs.org/@eslint-community%2feslint-utils cache-miss
+437 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2feslint-plugin cache-miss
+438 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2fparser cache-miss
+439 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2ftype-utils cache-miss
+440 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2futils cache-miss
+441 silly packumentCache corgi:https://registry.npmjs.org/eslint-config-next cache-miss
+442 silly packumentCache corgi:https://registry.npmjs.org/eslint-import-resolver-typescript cache-miss
+443 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-import cache-miss
+444 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-jsx-a11y cache-miss
+445 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-react cache-miss
+446 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-react-hooks cache-miss
+447 http fetch GET 200 https://registry.npmjs.org/eslint-config-next 332ms (cache revalidated)
+448 silly packumentCache corgi:https://registry.npmjs.org/eslint-config-next set size:3562761 disposed:false
+449 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2ftype-utils 432ms (cache revalidated)
+450 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2ftype-utils set size:4387270 disposed:false
+451 http fetch GET 200 https://registry.npmjs.org/eslint-import-resolver-typescript 563ms (cache revalidated)
+452 silly packumentCache corgi:https://registry.npmjs.org/eslint-import-resolver-typescript set size:138502 disposed:false
+453 http fetch GET 200 https://registry.npmjs.org/@eslint-community%2feslint-utils 580ms (cache revalidated)
+454 silly packumentCache corgi:https://registry.npmjs.org/@eslint-community%2feslint-utils set size:39826 disposed:false
+455 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-import 584ms (cache revalidated)
+456 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-import set size:238396 disposed:false
+457 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-jsx-a11y 609ms (cache revalidated)
+458 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-jsx-a11y set size:108835 disposed:false
+459 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-react 622ms (cache revalidated)
+460 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-react set size:309843 disposed:false
+461 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-react-hooks 657ms (cache revalidated)
+462 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-react-hooks set size:3927634 disposed:false
+463 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2futils 756ms (cache revalidated)
+464 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2futils set size:4404958 disposed:false
+465 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2fparser 872ms (cache revalidated)
+466 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2fparser set size:7776365 disposed:false
+467 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2feslint-plugin 1080ms (cache revalidated)
+468 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2feslint-plugin set size:9181152 disposed:false
+469 silly packumentCache corgi:https://registry.npmjs.org/cryptiles cache-miss
+470 http fetch GET 200 https://registry.npmjs.org/cryptiles 191ms (cache revalidated)
+471 silly packumentCache corgi:https://registry.npmjs.org/cryptiles set size:33327 disposed:false
+472 http fetch GET 200 https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.0.10.tgz 7445ms (cache miss)
+473 http fetch GET 200 https://registry.npmjs.org/next/-/next-16.0.10.tgz 39585ms (cache miss)
+474 info run sharp@0.34.5 install node_modules/sharp node install/check.js || npm run build
+475 info run sharp@0.34.5 install { code: 0, signal: null }
+476 silly ADD node_modules/@img/sharp-win32-arm64
+477 silly ADD node_modules/@img/sharp-linux-riscv64
+478 silly ADD node_modules/@img/sharp-linux-ppc64
+479 silly ADD node_modules/@img/sharp-libvips-linux-riscv64
+480 silly ADD node_modules/@img/sharp-libvips-linux-ppc64
+481 silly ADD node_modules/@img/colour
+482 silly REMOVE node_modules/streamsearch
+483 silly REMOVE node_modules/simple-swizzle
+484 silly CHANGE node_modules/sharp
+485 silly CHANGE node_modules/semver
+486 silly CHANGE node_modules/next
+487 silly REMOVE node_modules/is-arrayish
+488 silly CHANGE node_modules/detect-libc
+489 silly REMOVE node_modules/color-string
+490 silly REMOVE node_modules/color
+491 silly REMOVE node_modules/busboy
+492 silly REMOVE node_modules/@swc/counter
+493 silly CHANGE node_modules/@next/swc-win32-x64-msvc
+494 silly CHANGE node_modules/@next/swc-win32-arm64-msvc
+495 silly CHANGE node_modules/@next/swc-linux-x64-musl
+496 silly CHANGE node_modules/@next/swc-linux-x64-gnu
+497 silly CHANGE node_modules/@next/swc-linux-arm64-musl
+498 silly CHANGE node_modules/@next/swc-linux-arm64-gnu
+499 silly CHANGE node_modules/@next/swc-darwin-x64
+500 silly CHANGE node_modules/@next/swc-darwin-arm64
+501 silly CHANGE node_modules/@next/env
+502 silly CHANGE node_modules/@img/sharp-win32-x64
+503 silly CHANGE node_modules/@img/sharp-win32-ia32
+504 silly CHANGE node_modules/@img/sharp-wasm32
+505 silly CHANGE node_modules/@img/sharp-linuxmusl-x64
+506 silly CHANGE node_modules/@img/sharp-linuxmusl-arm64
+507 silly CHANGE node_modules/@img/sharp-linux-x64
+508 silly CHANGE node_modules/@img/sharp-linux-s390x
+509 silly CHANGE node_modules/@img/sharp-linux-arm64
+510 silly CHANGE node_modules/@img/sharp-linux-arm
+511 silly CHANGE node_modules/@img/sharp-libvips-linuxmusl-x64
+512 silly CHANGE node_modules/@img/sharp-libvips-linuxmusl-arm64
+513 silly CHANGE node_modules/@img/sharp-libvips-linux-x64
+514 silly CHANGE node_modules/@img/sharp-libvips-linux-s390x
+515 silly CHANGE node_modules/@img/sharp-libvips-linux-arm64
+516 silly CHANGE node_modules/@img/sharp-libvips-linux-arm
+517 silly CHANGE node_modules/@img/sharp-libvips-darwin-x64
+518 silly CHANGE node_modules/@img/sharp-libvips-darwin-arm64
+519 silly CHANGE node_modules/@img/sharp-darwin-x64
+520 silly CHANGE node_modules/@img/sharp-darwin-arm64
+521 silly CHANGE node_modules/@emnapi/runtime
+522 verbose cwd C:\Users\yashv\Downloads\Blunder-Buster-main\Blunder-Buster-main
+523 verbose os Windows_NT 10.0.26100
+524 verbose node v20.19.1
+525 verbose npm  v11.3.0
+526 verbose exit 0
+527 info ok
