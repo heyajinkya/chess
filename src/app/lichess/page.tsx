@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { postChessApi } from "../api/lichess";
 import { Header } from "@/components/Header";
 import { GoArrowRight } from "react-icons/go";
+import Image from "next/image";
 
 // Utility function to extract only the moves from the PGN
 const extractMoves = (pgn: string): string[] => {
@@ -299,7 +300,7 @@ const ChessGame = () => {
           className="absolute inset-0 flex items-center justify-center bg-black/75 z-50"
           style={{ animation: "fadeOut 1s forwards" }}
         >
-          <img
+          <Image
             src="/images/blunder.jpg"
             alt="Blunder Detected"
             className="w-64 h-64 object-contain"
@@ -431,7 +432,7 @@ const ChessGame = () => {
                     }}
                     customPieces={{
                       wK: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/wk.png"
                           alt="White King"
                           style={{
@@ -443,8 +444,8 @@ const ChessGame = () => {
                         />
                       ),
                       bK: ({ squareWidth }) => (
-                        <img
-                          src="/images/bK.png"
+                        <Image
+                          src="/images/bk.png"
                           alt="Black King"
                           style={{
                             width: squareWidth,
@@ -455,7 +456,7 @@ const ChessGame = () => {
                         />
                       ),
                       wQ: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/wq.png"
                           alt="White Queen"
                           style={{
@@ -467,7 +468,7 @@ const ChessGame = () => {
                         />
                       ),
                       bQ: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/bq.png"
                           alt="Black Queen"
                           style={{
@@ -479,7 +480,7 @@ const ChessGame = () => {
                         />
                       ),
                       wR: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/wr.png"
                           alt="White Rook"
                           style={{
@@ -491,7 +492,7 @@ const ChessGame = () => {
                         />
                       ),
                       bR: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/br.png"
                           alt="Black Rook"
                           style={{
@@ -503,7 +504,7 @@ const ChessGame = () => {
                         />
                       ),
                       wB: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/wb.png"
                           alt="White Bishop"
                           style={{
@@ -515,8 +516,8 @@ const ChessGame = () => {
                         />
                       ),
                       bB: ({ squareWidth }) => (
-                        <img
-                          src="/images/bB.png"
+                        <Image
+                          src="/images/bb.png"
                           alt="Black Bishop"
                           style={{
                             width: squareWidth,
@@ -527,7 +528,7 @@ const ChessGame = () => {
                         />
                       ),
                       wN: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/wn.png"
                           alt="White Knight"
                           style={{
@@ -539,7 +540,7 @@ const ChessGame = () => {
                         />
                       ),
                       bN: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/bn.png"
                           alt="Black Knight"
                           style={{
@@ -551,7 +552,7 @@ const ChessGame = () => {
                         />
                       ),
                       wP: ({ squareWidth }) => (
-                        <img
+                        <Image
                           src="/images/wp.png"
                           alt="White Pawn"
                           style={{
@@ -563,8 +564,8 @@ const ChessGame = () => {
                         />
                       ),
                       bP: ({ squareWidth }) => (
-                        <img
-                          src="/images/bP.png"
+                        <Image
+                          src="/images/bp.png"
                           alt="Black Pawn"
                           style={{
                             width: squareWidth,
